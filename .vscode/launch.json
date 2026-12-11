@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "CONTIGO - App movil (Android)",
+      "request": "launch",
+      "type": "dart",
+      "cwd": "contigo_flutter",
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "CONTIGO - Panel de operador (Chrome)",
+      "request": "launch",
+      "type": "dart",
+      "cwd": "contigo_panel",
+      "program": "lib/main.dart",
+      "deviceId": "chrome"
+    }
+  ]
+}
